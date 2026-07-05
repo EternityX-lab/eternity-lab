@@ -1,6 +1,7 @@
 {
   "name": "Eternity Lab",
   "short_name": "E-Lab",
+  "description": "A custom web-based timer application for background testing.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#1a1a1a",
