@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eternity-Lab Final Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="settings-icon">⚙️</div>
+
+    <div id="settings-menu" class="hidden">
+        <h3>Cloud Settings</h3>
+        
+        <label>Upload Background (Auto-Compress):</label>
+        <input type="file" id="photoInput" accept="image/*" capture="environment">
+        
+        <label>Upload Alarm Sound (Direct Upload):</label>
+        <input type="file" id="audioInput" accept="audio/*" capture="microphone">
+        
+        <p id="upload-status"></p>
+        <button id="closeSettingsBtn">Close Settings</button>
+    </div>
+
+    <div class="clock-face">
+        <div id="hand"></div>
+    </div>
+    
+    <div id="display">00</div>
+
+    <div class="bottom-controls">
+        <input type="number" id="timerInput" placeholder="Seconds (e.g., 10)">
+        <button id="startBtn">Start Timer</button>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
